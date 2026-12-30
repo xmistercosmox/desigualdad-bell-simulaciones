@@ -42,3 +42,7 @@ El programa tarda unos segundos y vuelve a generar `resultados.json` y la carpet
 | 5 | `fig3_S3_wigner_singlete` |
 | 6 | `fig5_S3_significancia` |
 | 7 | `fig4_S4_chsh` |
+
+## Licencia
+
+Este repositorio se distribuye con la [licencia MIT](LICENSE).
