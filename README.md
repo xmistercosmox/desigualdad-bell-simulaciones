@@ -4,6 +4,8 @@ Código, resultados numéricos y figuras del artículo *De los conjuntos al entr
 
 **Autor:** C.W. Tancayllo Chacca
 
+**DOI:** [10.5281/zenodo.25776200](https://doi.org/10.5281/zenodo.25776200) (versión 1.0.0, archivada en Zenodo)
+
 ## Qué hace cada simulación
 
 | Simulación | Pregunta | Resultado principal |

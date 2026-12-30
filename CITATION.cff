@@ -11,6 +11,7 @@ authors:
   - family-names: "Tancayllo Chacca"
     given-names: "Cosme Wilfredo"
 version: "1.0.0"
+doi: 10.5281/zenodo.25776200
 date-released: "2026-12-29"
 license: MIT
 repository-code: "https://github.com/xmistercosmox/desigualdad-bell-simulaciones"
