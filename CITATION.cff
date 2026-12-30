@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Si usa este código o estos resultados, cítelos con los datos siguientes."
+type: software
+title: "De los conjuntos al entrelazamiento: simulaciones S1-S4 de las desigualdades de Wigner y CHSH"
+abstract: >-
+  Código en Python, resultados numéricos y figuras de una secuencia didáctica de
+  cuatro simulaciones Monte Carlo sobre las desigualdades de Bell en las formas de
+  Wigner y CHSH. Cada simulación compara un modelo cuántico con uno local y realista.
+  Los datos son simulados y se reproducen con semillas fijas (2026 y 2027).
+authors:
+  - family-names: "Tancayllo Chacca"
+    given-names: "Cosme Wilfredo"
+version: "1.0.0"
+date-released: "2026-12-29"
+license: MIT
+repository-code: "https://github.com/xmistercosmox/desigualdad-bell-simulaciones"
+keywords:
+  - desigualdad de Bell
+  - desigualdad de Wigner
+  - CHSH
+  - simulación Monte Carlo
+  - enseñanza de la mecánica cuántica
